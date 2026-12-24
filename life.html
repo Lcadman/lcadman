@@ -3,102 +3,134 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Life & Cars — Logan Cadman</title>
+  <title>Life &amp; Cars — Logan Cadman</title>
   <meta name="description" content="The personal side of Logan Cadman; cars, mountains, off-roading, and living.">
+  <meta name="author" content="Logan Cadman">
+  <meta name="theme-color" content="#0b0c0e">
+  <meta property="og:title" content="Life &amp; Cars — Logan Cadman">
+  <meta property="og:description" content="The personal side of things; cars, mountains, off-roading, and trying to live.">
+  <meta property="og:url" content="https://logancadman.com/life.html">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-  <!-- Header -->
-  <header>
-    <h1>Life & Cars</h1>
-    <p>The personal side of things; cars, mountains, off-roading, and trying to live.</p>
-    
-    <nav>
-      <ul>
-        <a href="index.html" class="button">Home</a>
-        <a href="#garage" class="button">Garage</a>
-        <a href="#adventures" class="button">Adventures</a>
-        <a href="#blog" class="button">Blog</a>
-      </ul>
-    </nav>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="index.html">~/<span>logan</span><span class="full">cadman</span></a>
+      <nav aria-label="Main">
+        <ul class="topnav">
+          <li><a href="work.html">Work</a></li>
+          <li><a href="life.html" aria-current="page">Life &amp; Cars</a></li>
+          <li><a href="assets/LoganCadmanCV.pdf">Resume</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <!-- Main Content -->
-  <main>
+  <main id="main">
+    <div class="hero">
+      <div class="wrap">
+        <p class="eyebrow">~/life</p>
+        <h1>Life &amp; Cars</h1>
+        <p class="lede">The personal side of things; cars, mountains, off-roading, and trying to live.</p>
+      </div>
+    </div>
 
-    <!-- GARAGE SECTION -->
     <section id="garage">
-      <h2>Garage</h2>
-      <p>A look at the cars that have shaped the way I think, learn, and explore.</p>
-
-      <div class="card">
-        <h3>2012 Audi S4</h3>
-        <p>APR Dual Pulley · KW V1 Coilovers · Polo Performance Exhaust · APR CPS · 19x9 Peelers  
-        <br>My favorite car I’ve ever owned.</p>
-      </div>
-
-      <div class="card">
-        <h3>2016 Audi SQ5</h3>
-        <p>APR Stage 1 ECU + TCU · Bilstein B6 & H&R Springs · Spacers · Michelin CrossClimate 2  
-        <br>A fast daily that turned into a project.</p>
-      </div>
-
-      <div class="card">
-        <h3>2000 Toyota Tacoma</h3>
-        <p>232k miles · 4WD · Extended Cab  
-        <br>My simple, honest, go-anywhere truck. Perfect for mountain days.</p>
+      <div class="wrap">
+        <h2>Garage</h2>
+        <p class="intro">A look at the cars that have shaped the way I think, learn, and explore. I do my own wrenching.</p>
+        <div class="grid grid--2">
+          <article class="card">
+            <h3>2012 Audi S4 <span class="badge">track car</span></h3>
+            <p>My favorite car I've ever owned. Finally got it out on track at PPIR.</p>
+            <ul class="tags">
+              <li>APR dual pulley</li>
+              <li>KW V1 coilovers</li>
+              <li>Polo Performance exhaust</li>
+              <li>APR CPS</li>
+              <li>19x9 Peelers</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Audi RS5</h3>
+            <p>A naturally aspirated V8 that still makes me grin.</p>
+            <ul class="tags">
+              <li>V8</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>2016 Audi SQ5 <span class="badge">daily</span></h3>
+            <p>A fast daily that turned into a project.</p>
+            <ul class="tags">
+              <li>APR Stage 1 ECU + TCU</li>
+              <li>Bilstein B6</li>
+              <li>H&amp;R springs</li>
+              <li>Spacers</li>
+              <li>Michelin CrossClimate 2</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>2000 Toyota Tacoma</h3>
+            <p>My simple, honest, go-anywhere truck. Perfect for mountain days, and it refuses to die.</p>
+            <ul class="tags">
+              <li>232k miles</li>
+              <li>4WD</li>
+              <li>Extended cab</li>
+            </ul>
+          </article>
+        </div>
       </div>
     </section>
 
-
-    <!-- ADVENTURES SECTION -->
     <section id="adventures">
-      <h2>Adventures</h2>
-      <p>
-        Trails, mountains, off-road trips, and the outdoors.  
-        Moments that make me slow down and live a simpler life.
-      </p>
-
-      <div class="card">
-        <h3>Off-Road Trails</h3>
-        <p>Exploring Colorado’s Front Range, testing what a high-mile Tacoma can do.</p>
-      </div>
-
-      <div class="card">
-        <h3>Mountains & Drives</h3>
-        <p>Driving for the sake of driving, finding peace in long quiet roads.</p>
+      <div class="wrap">
+        <h2>Adventures</h2>
+        <p class="intro">Trails, mountains, off-road trips, and the outdoors. Moments that make me slow down and live a simpler life.</p>
+        <div class="grid grid--2">
+          <div class="card">
+            <h3>Off-road trails</h3>
+            <p>Exploring Colorado's Front Range, testing what a high-mile Tacoma can do.</p>
+          </div>
+          <div class="card">
+            <h3>Mountains &amp; drives</h3>
+            <p>Driving for the sake of driving, finding peace in long quiet roads.</p>
+          </div>
+        </div>
       </div>
     </section>
 
-
-    <!-- BLOG SECTION -->
     <section id="blog">
-      <h2>Blog</h2>
-      <p>Thoughts, journals, car notes, and anything I feel like writing down.</p>
-
-      <div class="card">
-        <h3>Starting Simple Living</h3>
-        <p>Figuring out what actually makes life peaceful — and what doesn’t.</p>
-      </div>
-
-      <div class="card">
-        <h3>Why I Love Old Trucks</h3>
-        <p>There’s something about slow, analog vehicles that keeps me grounded.</p>
-      </div>
-
-      <div class="card">
-        <h3>Colorado Drives</h3>
-        <p>Documenting my favorite drives, viewpoints, and quiet places.</p>
+      <div class="wrap">
+        <h2>Blog</h2>
+        <p class="intro">Thoughts, journals, car notes, and anything I feel like writing down.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>Starting simple living</h3>
+            <p>Figuring out what actually makes life peaceful, and what doesn't.</p>
+          </div>
+          <div class="card">
+            <h3>Why I love old trucks</h3>
+            <p>There's something about slow, analog vehicles that keeps me grounded.</p>
+          </div>
+          <div class="card">
+            <h3>Colorado drives</h3>
+            <p>Documenting my favorite drives, viewpoints, and quiet places.</p>
+          </div>
+        </div>
       </div>
     </section>
-
   </main>
 
-  <!-- Footer -->
-  <footer>
-    <p>&copy; 2025 Logan Cadman</p>
+  <footer class="footer">
+    <div class="wrap">
+      <span>&copy; <span data-year>2026</span> Logan Cadman</span>
+      <a href="index.html">Back home</a>
+    </div>
   </footer>
-
 </body>
 </html>
